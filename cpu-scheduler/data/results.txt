@@ -1,0 +1,7 @@
+CPU Scheduling Results - Wed Dec  2 18:50:41 BST 2026
+Total Processes: 5
+Algorithm   Avg WT   Avg TAT
+FCFS        7.40     11.80
+SJF         5.20     9.60
+SRTF        4.80     9.20
+Best Algorithm: SRTF
