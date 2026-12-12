@@ -66,7 +66,7 @@ echo ""
 echo "Best Algorithm (lowest average waiting time): $best"
 
 {
-    echo "CPU Scheduling Results - "
+    echo "CPU Scheduling Results - $(date)"
     echo "Total Processes: $count"
     echo "Algorithm   Avg WT   Avg TAT"
     echo "FCFS        $fcfs_wt     $fcfs_tat"
