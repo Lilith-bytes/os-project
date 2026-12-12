@@ -45,7 +45,6 @@ do
         fi
     done
 
-    # Gantt chart: start a new block whenever the running process changes
     if [ $shortest -ne $last ]
     then
         if [ $g -gt 0 ]
