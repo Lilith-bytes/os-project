@@ -28,7 +28,6 @@ echo "Total Burst Time: $total_bt"
 echo "Average Burst Time: $avg_bt"
 echo "Average Arrival Time: $avg_at"
 
-# Run each algorithm and collect its averages
 fcfs_out=$(bash fcfs.sh)
 sjf_out=$(bash sjf.sh)
 srtf_out=$(bash srtf.sh)
@@ -48,7 +47,6 @@ echo "FCFS        $fcfs_wt     $fcfs_tat"
 echo "SJF         $sjf_wt     $sjf_tat"
 echo "SRTF        $srtf_wt     $srtf_tat"
 
-# Find the best algorithm (lowest average waiting time)
 best="FCFS"
 best_wt=$fcfs_wt
 
@@ -67,7 +65,6 @@ fi
 echo ""
 echo "Best Algorithm (lowest average waiting time): $best"
 
-# Save results
 {
     echo "CPU Scheduling Results - $(date)"
     echo "Total Processes: $count"
